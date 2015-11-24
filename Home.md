@@ -14,6 +14,10 @@ By hurting the revenue of other miners, selfish mining has the potential to make
 
 This project will use two methods to detect selfish mining based on data in the blockchain. The first method is counting the number of orphaned blocks. Successful selfish mining will produce more orphaned blocks than normal. The second is the amount of time between blocks. Without selfish mining, the time between blocks should be distributed exponentially. With selfish mining, the number of short intervals between blocks will be increased.
 
+## Data Sources
+
+The BlockCypher API will be used to collect data about blocks in the past. The BlockChain.info API will be used to collect live data about new blocks including orphaned blocks.
+
 ## Team Members
 
 fc5fz
